@@ -1,0 +1,30 @@
+<div class="control-panel">
+    <p>Dodaj samochód</p>
+    <div class="create-car-button button" (click)="createCar(Direction.EAST, Direction.WEST)">Wschód → Zachód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.EAST, Direction.NORTH)">Wschód → Północ</div>
+    <div class="create-car-button button" (click)="createCar(Direction.EAST, Direction.SOUTH)">Wschód → Południe</div>
+    <div class="create-car-button button" (click)="createCar(Direction.WEST, Direction.EAST)">Zachód → Wschód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.WEST, Direction.NORTH)">Zachód → Północ</div>
+    <div class="create-car-button button" (click)="createCar(Direction.WEST, Direction.SOUTH)">Zachód → Południe</div>
+    <div class="create-car-button button" (click)="createCar(Direction.NORTH, Direction.EAST)">Północ → Wschód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.NORTH, Direction.WEST)">Północ → Zachód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.NORTH, Direction.SOUTH)">Północ → Południe</div>
+    <div class="create-car-button button" (click)="createCar(Direction.SOUTH, Direction.EAST)">Południe → Wschód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.SOUTH, Direction.WEST)">Południe → Zachód</div>
+    <div class="create-car-button button" (click)="createCar(Direction.SOUTH, Direction.NORTH)">Południe → Północ</div>
+
+    <p>Dodaj pieszego</p>
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.EAST_NORTH, PedestrialPosition.EAST_SOUTH)">Wschód ↑</div>
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.EAST_SOUTH, PedestrialPosition.EAST_NORTH)">Wschód ↓</div>
+
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.WEST_NORTH, PedestrialPosition.WEST_SOUTH)">Zachód ↑</div>
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.WEST_SOUTH, PedestrialPosition.WEST_NORTH)">Zachód ↓</div>
+
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.NORTH_EAST, PedestrialPosition.NORTH_WEST)">Północ ←</div>
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.NORTH_WEST, PedestrialPosition.NORTH_EAST)">Północ →</div>
+
+        <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.SOUTH_EAST, PedestrialPosition.SOUTH_WEST)">Południe ←</div>
+    <div class="create-car-button button" (click)="createPedestrial(PedestrialPosition.SOUTH_WEST, PedestrialPosition.SOUTH_EAST)">Południe →</div>
+
+    <div class="next-step button" (click)="updateState()">Następny krok</div>
+</div>

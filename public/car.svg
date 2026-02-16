@@ -1,0 +1,50 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+    <svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Car body -->
+        <rect x="136" y="52" width="240" height="408" rx="90" fill="#8b00d1"></rect>
+
+        <!-- Body inner highlight -->
+        <rect x="156" y="72" width="200" height="368" rx="76" fill="#FFFFFF" opacity="0.24"></rect>
+
+        <!-- Hood / trunk panels -->
+        <rect x="168" y="92" width="176" height="74" rx="26" fill="#FFFFFF" opacity="0.62"></rect>
+
+        <!-- Center console / spine -->
+        <rect x="248" y="210" width="16" height="92" rx="8" fill="#6B757D" opacity="0.55"></rect>
+
+        <!-- Lights (front) -->
+        <rect x="158" y="40" width="44" height="18" rx="9" fill="#FFFFFF"></rect>
+        <rect x="310" y="40" width="44" height="18" rx="9" fill="#FFFFFF"></rect>
+
+        <!-- Lights (rear) -->
+        <rect x="158" y="384" width="44" height="18" rx="9" fill="#FFFFFF" opacity="0.2"></rect>
+        <rect x="310" y="384" width="44" height="18" rx="9" fill="#FFFFFF" opacity="0.2"></rect>
+
+        <!-- Mirrors -->
+        <path d="M136 206
+            C120 210 112 224 112 240
+            V272
+            C112 288 120 302 136 306
+            Z" fill="#BFC7CC"></path>
+        <path d="M376 206
+            C392 210 400 224 400 240
+            V272
+            C400 288 392 302 376 306
+            Z" fill="#BFC7CC"></path>
+
+        <!-- Wheels -->
+        <rect x="106" y="120" width="40" height="86" rx="18" fill="black"></rect>
+        <rect x="366" y="120" width="40" height="86" rx="18" fill="black"></rect>
+        <rect x="106" y="306" width="40" height="86" rx="18" fill="black"></rect>
+        <rect x="366" y="306" width="40" height="86" rx="18" fill="black"></rect>
+
+        <!-- Wheel highlights -->
+        <rect x="114" y="132" width="24" height="62" rx="12" fill="#FFFFFF" opacity="0.22"></rect>
+        <rect x="374" y="132" width="24" height="62" rx="12" fill="#FFFFFF" opacity="0.22"></rect>
+        <rect x="114" y="318" width="24" height="62" rx="12" fill="#FFFFFF" opacity="0.22"></rect>
+        <rect x="374" y="318" width="24" height="62" rx="12" fill="#FFFFFF" opacity="0.22"></rect>
+
+        <!-- Outline -->
+        <rect x="136" y="52" width="240" height="408" rx="90" stroke="#6B757D" stroke-width="6" opacity="0.35"></rect>
+    </svg>

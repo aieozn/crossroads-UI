@@ -1,0 +1,12 @@
+#simulation-view {
+    width: 100%;
+    display: flex;
+
+    app-crossroads-map {
+        flex: 1;
+    }
+
+    app-control-panel {
+        flex: 0 0 300px;
+    }
+}

@@ -1,0 +1,77 @@
+import { Direction, PedestrialPosition } from "../config/queue";
+
+export type CarDefinition = {
+    id: string,
+    from: Direction,
+    to: Direction
+}
+
+export type PedestrialStatus = {
+    id: string;
+    from: PedestrialPosition;
+    to: PedestrialPosition;
+    active: PedestrialPosition;
+}
+
+export type UpdateSimulationMessage = {
+    state: Partial<Record<Light, LightColor>>;
+    roads: Record<Road, CarDefinition[]>;
+    pedestrials: PedestrialStatus[]
+}
+
+export enum LightColor {
+    RED = 'RED', GREEN = 'GREEN', YELLOW = 'YELLOW', GREEN_ARROW = 'GREEN_ARROW'
+};
+
+export enum Light {
+    EAST_FORWARD_OR_RIGHT = 'EAST_FORWARD_OR_RIGHT',
+    EAST_CROSSING = 'EAST_CROSSING',
+    EAST_LEFT = 'EAST_LEFT',
+
+    WEST_LEFT = 'WEST_LEFT',
+    WEST_FORWARD = 'WEST_FORWARD',
+    WEST_RIGHT = 'WEST_RIGHT',
+    WEST_CROSSING = 'WEST_CROSSING',
+
+    NORTH_FORWARD_OR_RIGHT = 'NORTH_FORWARD_OR_RIGHT',
+    NORTH_LEFT = 'NORTH_LEFT',
+    NORTH_CROSSING_PRECEDING = 'NORTH_CROSSING_PRECEDING',
+    NORTH_CROSSING_FOLLOWING = 'NORTH_CROSSING_FOLLOWING',
+
+    SOUTH_LEFT = 'SOUTH_LEFT',
+    SOUTH_FORWARD_LEFT = 'SOUTH_FORWARD_LEFT',
+    SOUTH_FORWARD_RIGHT = 'SOUTH_FORWARD_RIGHT',
+    SOUTH_RIGHT = 'SOUTH_RIGHT',
+    SOUTH_CROSSING_PRECEDING = 'SOUTH_CROSSING_PRECEDING',
+    SOUTH_CROSSING_FOLLOWING = 'SOUTH_CROSSING_FOLLOWING'
+}
+
+export enum Road {
+    EAST = 'EAST',
+    EAST_FORWARD_OR_RIGHT = 'EAST_FORWARD_OR_RIGHT',
+    EAST_LEFT = 'EAST_LEFT',
+
+    WEST = 'WEST',
+    WEST_LEFT = 'WEST_LEFT',
+    WEST_FORWARD = 'WEST_FORWARD',
+    WEST_RIGHT = 'WEST_RIGHT',
+    WEST_RIGHT_ARROW = 'WEST_RIGHT_ARROW',
+
+    NORTH_FORWARD_OR_RIGHT = 'NORTH_FORWARD_OR_RIGHT',
+    NORTH_LEFT = 'NORTH_LEFT',
+
+    SOUTH_LEFT = 'SOUTH_LEFT',
+    SOUTH_FORWARD_LEFT = 'SOUTH_FORWARD_LEFT',
+    SOUTH_FORWARD_RIGHT = 'SOUTH_FORWARD_RIGHT',
+    SOUTH_RIGHT = 'SOUTH_RIGHT',
+    SOUTH_RIGHT_ARROW = 'SOUTH_RIGHT_ARROW'
+}
+
+export enum Crossing {
+    EAST = 'EAST',
+    WEST = 'WEST',
+    NORTH_CROSSING_PRECEDING = 'NORTH_CROSSING_PRECEDING',
+    NORTH_CROSSING_FOLLOWING = 'NORTH_CROSSING_FOLLOWING',
+    SOUTH_CROSSING_PRECEDING = 'SOUTH_CROSSING_PRECEDING', 
+    SOUTH_CROSSING_FOLLOWING = 'SOUTH_CROSSING_FOLLOWING'
+}

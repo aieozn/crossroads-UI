@@ -1,0 +1,37 @@
+<div id="crossroads-map">
+    <img src="/assets/map.png">
+
+    <app-street-light [name]="Light.EAST_FORWARD_OR_RIGHT" style="left: 60.4%; top: 46.6%; width: 1.3%; height: 12.3%; transform: rotate(-84.5deg);"></app-street-light>
+    <app-street-light [name]="Light.EAST_LEFT" style="left: 56.9%; top: 54.2%; width: 8%; height: 1.7%; transform: rotate(5.5deg);"></app-street-light>
+    <app-street-light [name]="Light.EAST_CROSSING" style="left: 51.66%; top: 54%; width: 5.5%; height: 2.5%; transform: rotate(96deg);"></app-street-light>
+
+    <app-street-light [name]="Light.WEST_LEFT" style="left: 20.7%; top: 49.3%; width: 8%; height: 1.7%; transform: rotate(5.5deg);"></app-street-light>
+    <app-street-light [name]="Light.WEST_FORWARD" style="left: 20.5%; top: 51.4%; width: 8%; height: 1.9%; transform: rotate(5.5deg);"></app-street-light>
+    <app-street-light [name]="Light.WEST_RIGHT" style="left: 23.9%; top: 48.3%; width: 1.2%; height: 12%; transform: rotate(95.5deg);"></app-street-light>
+    <app-street-light [name]="Light.WEST_CROSSING" style="left: 27.7%; top: 50.8%; width: 6%; height: 2.5%; transform: rotate(95deg);"></app-street-light>
+
+    <app-street-light [name]="Light.NORTH_FORWARD_OR_RIGHT" style="left: 36.4%; top: 27.6%; width: 8%; height: 2%; transform: rotate(92deg);"></app-street-light>
+    <app-street-light [name]="Light.NORTH_LEFT" style="left: 38%; top: 27.5%; width: 8%; height: 2%; transform: rotate(92deg);"></app-street-light>
+    <app-street-light [name]="Light.NORTH_CROSSING_PRECEDING" style="left: 39.3%; top: 37.1%; width: 3.2%; height: 2.5%; transform: rotate(1.5deg);"></app-street-light>
+    <app-street-light [name]="Light.NORTH_CROSSING_FOLLOWING" style="left: 43.25%; top: 37.1%; width: 3.2%; height: 2.9%; transform: rotate(2deg);"></app-street-light>
+
+    <app-street-light [name]="Light.SOUTH_LEFT" style="left: 37.4%; top: 74.8%; width: 8%; height: 1.7%; transform: rotate(93deg);"></app-street-light>
+    <app-street-light [name]="Light.SOUTH_FORWARD_LEFT" style="left: 38.7%; top: 74.8%; width: 8%; height: 1.8%; transform: rotate(93deg);"></app-street-light>
+    <app-street-light [name]="Light.SOUTH_FORWARD_RIGHT" style="left: 40.2%; top: 74.8%; width: 8%; height: 2%; transform: rotate(93deg);"></app-street-light>
+    <app-street-light [name]="Light.SOUTH_RIGHT" style="left: 45.1%; top: 69.7%; width: 1.2%; height: 12.3%; transform: rotate(2.5deg);"></app-street-light>
+    <app-street-light [name]="Light.SOUTH_CROSSING_PRECEDING" style="left: 41.2%; top: 63%; width: 6%; height: 3.1%; transform: rotate(2deg);"></app-street-light>
+    <app-street-light [name]="Light.SOUTH_CROSSING_FOLLOWING" style="left: 35.2%; top: 62.6%; width: 5%; height: 3%; transform: rotate(2deg);"></app-street-light>
+
+
+    <div class="cars">
+        @for (carId of carIds; track carId) {
+            <app-car [id]="carId"></app-car>
+        }
+    </div>
+
+    <div class="pedestrials">
+        @for (pedestrialId of pedestrialIds; track pedestrialId) {
+            <app-pedestrial [id]="pedestrialId"></app-pedestrial>
+        }
+    </div>
+</div>
